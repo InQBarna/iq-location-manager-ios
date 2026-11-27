@@ -68,3 +68,8 @@ Differences to be aware of:
 
 The original code is kept in `IQLocationManager/` for projects that still depend on the pod.
 It will receive no further updates.
+
+## License
+
+MIT, see [LICENSE](LICENSE). This applies to both the legacy Objective-C code and the Swift
+replacement files, which you are free to copy and modify.

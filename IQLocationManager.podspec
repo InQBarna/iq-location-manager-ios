@@ -4,7 +4,7 @@ Pod::Spec.new do |s|
   s.summary      = "[ARCHIVED, see README for the Swift replacement] Helper for getting user's device location"
   s.homepage     = "https://github.com/InQBarna/iq-location-manager-ios"
   s.author       = { "Nacho Sanchez" => "nacho.sanchez@inqbarna.com", "Héctor Marqués" => "hector.marques@inqbarna.com"  }
-  s.license      = 'commercial'
+  s.license      = { :type => 'MIT', :file => 'LICENSE' }
 
   s.ios.deployment_target = '12.0'
 
